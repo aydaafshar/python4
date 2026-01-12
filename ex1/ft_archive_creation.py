@@ -1,5 +1,6 @@
 FILENAME = "new_discovery.txt"
 
+
 def main():
     print("=== CYBER ARCHIVES - PRESERVATION SYSTEM ===")
     print(f"Initializing new storage unit: {FILENAME}")
@@ -21,6 +22,7 @@ def main():
 
     print("Data inscription complete. Storage unit sealed.")
     print(f"Archive '{FILENAME}' ready for long-term preservation.")
+
 
 if __name__ == "__main__":
     main()

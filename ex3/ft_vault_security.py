@@ -1,6 +1,7 @@
 READ_FILE = "classified_vault.txt"
 WRITE_FILE = "secure_archive.txt"
 
+
 def main():
     print("=== CYBER ARCHIVES - VAULT SECURITY SYSTEM ===")
 
@@ -19,6 +20,7 @@ def main():
     print("Vault automatically sealed upon completion")
 
     print("\nAll vault operations completed with maximum security.")
+
 
 if __name__ == "__main__":
     main()

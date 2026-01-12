@@ -1,5 +1,6 @@
 FILENAME = "ancient_fragment.txt"
 
+
 def main():
     print("=== CYBER ARCHIVES - DATA RECOVERY SYSTEM ===")
     print(f"\nAccessing Storage Vault: {FILENAME}")
@@ -9,7 +10,6 @@ def main():
     except FileNotFoundError:
         print("ERROR: Storage vault not found. Run data generator first.")
         return
-    
 
     print("Connection established...")
     print("\nRECOVERED DATA:")
@@ -18,7 +18,8 @@ def main():
     print(data, end="")
 
     f.close()
-    print("Data recovery complete. Storage unit disconnected.")
+    print("\nData recovery complete. Storage unit disconnected.")
+
 
 if __name__ == "__main__":
     main()
