@@ -1,12 +1,14 @@
-FILENAME = "new_discovery.txt"
+FILENAME: str = "new_discovery.txt"
 
 
-def main():
+def main() -> None:
     print("=== CYBER ARCHIVES - PRESERVATION SYSTEM ===")
+    print()
     print(f"Initializing new storage unit: {FILENAME}")
 
     f = open(FILENAME, "w")
     print("Storage unit created successfully...")
+    print()
     print("Inscribing preservation data...")
 
     print("[ENTRY 001] New quantum algorithm discovered")
@@ -15,7 +17,7 @@ def main():
     print("[ENTRY 002] Efficiency increased by 347%")
     f.write("[ENTRY 002] Efficiency increased by 347%\n")
 
-    print("[ENTRY 003] Archived by Data Archivist trainee")
+    print("[ENTRY 003] Archived by Data Archivist trainee\n")
     f.write("[ENTRY 003] Archived by Data Archivist trainee\n")
 
     f.close()
