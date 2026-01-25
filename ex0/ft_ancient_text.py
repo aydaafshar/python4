@@ -1,7 +1,7 @@
-FILENAME = "ancient_fragment.txt"
+FILENAME: str = "ancient_fragment.txt"
 
 
-def main():
+def main() -> None:
     print("=== CYBER ARCHIVES - DATA RECOVERY SYSTEM ===")
     print(f"\nAccessing Storage Vault: {FILENAME}")
 
@@ -15,7 +15,7 @@ def main():
     print("\nRECOVERED DATA:")
 
     data = f.read()
-    print(data, end="")
+    print(data)
 
     f.close()
     print("\nData recovery complete. Storage unit disconnected.")

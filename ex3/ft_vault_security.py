@@ -1,8 +1,8 @@
-READ_FILE = "classified_vault.txt"
-WRITE_FILE = "secure_archive.txt"
+READ_FILE: str = "classified_data.txt"
+WRITE_FILE: str = "secure_archive.txt"
 
 
-def main():
+def main() -> None:
     print("=== CYBER ARCHIVES - VAULT SECURITY SYSTEM ===")
 
     print("\nInitiating secure vault access...")
@@ -11,7 +11,7 @@ def main():
     print("\nSECURE EXTRACTION:")
     with open(READ_FILE, "r") as f:
         data = f.read()
-    print(data, end="")
+    print(data)
 
     print("\nSECURE PRESERVATION:")
     with open(WRITE_FILE, "w") as f:
